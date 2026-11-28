@@ -56,16 +56,27 @@ A biblioteca normalmente utilizada é a Jackson. É ela que, de forma automátic
 ## 7-Anotações
 
 Anotação	Onde é utilizada?	Para que serve?
+
 @SpringBootApplication	Na classe principal	Marca a classe de inicialização da aplicação Spring Boot, reunindo @Configuration, @EnableAutoConfiguration e @ComponentScan
+
 @RestController	Em classes (controllers)	Indica que a classe recebe requisições HTTP e que o retorno dos métodos faz parte da resposta
+
 @RequestMapping	Em classes ou métodos	Define o caminho base das requisições, como o /quartos
+
 @GetMapping	Em métodos	Faz o método ser executado quando chegar uma requisição GET
+
 @PostMapping	Em métodos	Faz o método ser executado quando chegar uma requisição POST, utilizada para criar
+
 @PutMapping	Em métodos	Faz o método ser executado quando chegar uma requisição PUT, utilizada para atualizar
+
 @DeleteMapping	Em métodos	Faz o método ser executado quando chegar uma requisição DELETE, utilizada para remover
+
 @PathVariable	Em parâmetros de métodos	Extrai um valor que está na própria URL, como o {id} de /quartos/10
+
 @RequestParam	Em parâmetros de métodos	Lê um parâmetro da query string, como o ?tipo=DUPLO
+
 @RequestBody	Em parâmetros de métodos	Converte o JSON enviado no corpo da requisição em um objeto Java
+
 @Service	Em classes da camada de serviço	Informa ao Spring que a classe é um componente de serviço, que será criado e gerenciado como um Bean
 
 ## 8-Qual a diferença entre Controller, Service e Repository?
